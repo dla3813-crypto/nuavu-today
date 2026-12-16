@@ -1,21 +1,21 @@
 {
- "updated": "12.16 17:32",
+ "updated": "12.16 19:32",
  "items": [
   {
    "rank": 1,
-   "no": 2381,
-   "name": "[3color]나코 스트링 밴딩 후드 집업 플리스 자켓",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261113/534125acfc7c18f018782fff667453f9.gif",
-   "price": 38500,
+   "no": 2486,
+   "name": "[3color]레이 퍼 폴딩 레이스업 플랫폼 스웨이드 부츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/092f6af4ca45a5c6771b4ca3e7782263.gif",
+   "price": 39500,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 2,
-   "no": 2322,
-   "name": "로아 베이직 사선 더플 블랙 후드 숏 코트 자켓",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/744fbf6426884510bf1889e32419de3a.gif",
-   "price": 47500,
+   "no": 2411,
+   "name": "[2color]하노 노르딕 눈꽃 앙고라 니트 후드 집업",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261116/fff34e141a50bb77fa1c1fbbc86ea818.gif",
+   "price": 33600,
    "sale": null,
    "soldout": false
   },
@@ -30,33 +30,24 @@
   },
   {
    "rank": 4,
-   "no": 2323,
-   "name": "코렌 스트라이프 버튼 레이어드 자수 미디 스커트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/8b502545c430466eccf98728f51691e2.gif",
-   "price": 31500,
+   "no": 2322,
+   "name": "로아 베이직 사선 더플 블랙 후드 숏 코트 자켓",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/744fbf6426884510bf1889e32419de3a.gif",
+   "price": 47500,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 5,
-   "no": 2486,
-   "name": "[3color]레이 퍼 폴딩 레이스업 플랫폼 스웨이드 부츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/092f6af4ca45a5c6771b4ca3e7782263.gif",
-   "price": 39500,
+   "no": 2311,
+   "name": "[긴팔+블라우스 세트]우드 카라 퍼프 브라운 블라우스 긴팔 투피스 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/451e1c883cae2731d8d66f170fc52f23.gif",
+   "price": 35900,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 6,
-   "no": 2401,
-   "name": "[2color,벨트포함]키나 모직 미디 플리츠 스커트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261115/c8fa89d74ba0bad453b4ff94f86e2be0.gif",
-   "price": 29800,
-   "sale": null,
-   "soldout": false
-  },
-  {
-   "rank": 7,
    "no": 2433,
    "name": "[2color]코나 플라워 배색 골덴 아노락 반집업 오버핏 맨투맨",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/504a180312b2be77b39c89972138730a.gif",
@@ -65,7 +56,25 @@
    "soldout": false
   },
   {
+   "rank": 7,
+   "no": 2323,
+   "name": "코렌 스트라이프 버튼 레이어드 자수 미디 스커트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/8b502545c430466eccf98728f51691e2.gif",
+   "price": 31500,
+   "sale": null,
+   "soldout": false
+  },
+  {
    "rank": 8,
+   "no": 2371,
+   "name": "[3color]모모 도트 뽀글이 메리제인 플랫슈즈",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261103/2827d5e01747b536a5db14af9654ba9c.gif",
+   "price": 33600,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 9,
    "no": 2212,
    "name": "[3color]루노 워싱 프릴 미디 스커트",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260916/3ca52a7400aa5622dcde23dc39901570.gif",
@@ -74,7 +83,7 @@
    "soldout": false
   },
   {
-   "rank": 9,
+   "rank": 10,
    "no": 2434,
    "name": "[3color,투피스세트]히요 리본 프릴 퍼프 니트 탑 레이스 하이넥 긴팔 티셔츠 세트",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/b3ed352bf3bb7bb2e21f2e23dde69d00.gif",
@@ -83,25 +92,34 @@
    "soldout": false
   },
   {
-   "rank": 10,
-   "no": 2177,
-   "name": "[4color]플라워 패턴 라운드넥 니트 가디건",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260901/495c269c0264306e782fd1a08f56a134.gif",
-   "price": 23900,
-   "sale": null,
-   "soldout": false
-  },
-  {
    "rank": 11,
-   "no": 2430,
-   "name": "키리 플라워 자수 펠트 A라인 스커트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261117/7c67fb9e342eb4f8a3bcdc294ddf2bb4.gif",
-   "price": 30500,
+   "no": 2464,
+   "name": "[4color]에리 퍼 귀달이 스웨이드 트래퍼 캡",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/0fe7cd3e2a8ea5ce76a6f3db8e106ad8.jpg",
+   "price": 21500,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 12,
+   "no": 2378,
+   "name": "아코 떡볶이 단추 하이넥 퍼 숏 자켓",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261113/e1f1d5a988ccbfb5bb2e387b09fd0cf0.gif",
+   "price": 34500,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 13,
+   "no": 2381,
+   "name": "[3color]나코 스트링 밴딩 후드 집업 플리스 자켓",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261113/534125acfc7c18f018782fff667453f9.gif",
+   "price": 38500,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 14,
    "no": 2329,
    "name": "[2color]바인 후드 버튼 후리스 후드 집업",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/a3c8aa30c6eaa8b2c917ba260d22f8d1.gif",
@@ -110,29 +128,11 @@
    "soldout": false
   },
   {
-   "rank": 13,
-   "no": 1637,
-   "name": "[2color,퍼안감]윈터 퍼 부츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20251218/00800b605883e3e5a3eb273f294992b8.jpg",
-   "price": 35900,
-   "sale": null,
-   "soldout": false
-  },
-  {
-   "rank": 14,
-   "no": 2408,
-   "name": "[2color]리츠 라운드 카라 리본 포켓 더블 버튼 모직 숏 자켓",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261115/b2378ead84d5a608a8aa7310a001bdda.gif",
-   "price": 53500,
-   "sale": null,
-   "soldout": false
-  },
-  {
    "rank": 15,
-   "no": 1684,
-   "name": "[3color]숏 카라 크롭 울 코트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260122/0ce4d64723790b2b3bd97425f5561298.gif",
-   "price": 39800,
+   "no": 2401,
+   "name": "[2color,벨트포함]키나 모직 미디 플리츠 스커트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261115/c8fa89d74ba0bad453b4ff94f86e2be0.gif",
+   "price": 29800,
    "sale": null,
    "soldout": false
   }
