@@ -1,5 +1,5 @@
 {
- "updated": "12.22 16:25",
+ "updated": "12.22 18:25",
  "items": [
   {
    "rank": 1,
@@ -21,19 +21,19 @@
   },
   {
    "rank": 3,
-   "no": 2252,
-   "name": "[긴팔 세트 투피스][3color]윈터 모직 도트 카라 폴라 투피스 세트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/960e4c05dac1d939105514c2b72aa7cb.gif",
-   "price": 35500,
+   "no": 2420,
+   "name": "[2color]키에 라운드 카라 싱글 버튼 모직 하프 코트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261117/b92c8925e170ec061df07b70543e353f.gif",
+   "price": 54900,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 4,
-   "no": 2322,
-   "name": "로아 베이직 사선 더플 블랙 후드 숏 코트 자켓",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/744fbf6426884510bf1889e32419de3a.gif",
-   "price": 47500,
+   "no": 2497,
+   "name": "미루 스퀘어넥 레이스 셔링 긴팔 티셔츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261208/dbaac0658b772647f9c7ca7c66a78512.gif",
+   "price": 21900,
    "sale": null,
    "soldout": false
   },
@@ -48,15 +48,24 @@
   },
   {
    "rank": 6,
-   "no": 2420,
-   "name": "[2color]키에 라운드 카라 싱글 버튼 모직 하프 코트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261117/b92c8925e170ec061df07b70543e353f.gif",
-   "price": 54900,
+   "no": 2322,
+   "name": "로아 베이직 사선 더플 블랙 후드 숏 코트 자켓",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/744fbf6426884510bf1889e32419de3a.gif",
+   "price": 47500,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 7,
+   "no": 2252,
+   "name": "[긴팔 세트 투피스][3color]윈터 모직 도트 카라 폴라 투피스 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/960e4c05dac1d939105514c2b72aa7cb.gif",
+   "price": 35500,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 8,
    "no": 2323,
    "name": "코렌 스트라이프 버튼 레이어드 자수 미디 스커트",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/8b502545c430466eccf98728f51691e2.gif",
@@ -65,7 +74,7 @@
    "soldout": false
   },
   {
-   "rank": 8,
+   "rank": 9,
    "no": 2301,
    "name": "[투피스 세트]언발 타이 리본  도트 퍼프 투피스 세트",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261012/ac13ce16fbb06100f25b170ac4ccfef3.gif",
@@ -74,20 +83,11 @@
    "soldout": false
   },
   {
-   "rank": 9,
-   "no": 2436,
-   "name": "리네 그레이 레이스 티어드 캉캉 밴딩 미디 스커트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/7cd640c50ad9ecfdff5bdf7e0891e03d.gif",
-   "price": 36500,
-   "sale": null,
-   "soldout": false
-  },
-  {
    "rank": 10,
-   "no": 2254,
-   "name": "[2color]버튼 모직 카라 퍼 포인트 패딩 숏 자켓",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260923/bb656591e6427d16888435c0e7794498.gif",
-   "price": 59800,
+   "no": 2222,
+   "name": "[2color,투피스]어텀 모직 카라 플라워 패턴 긴팔 투피스 자켓 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260917/ced5e7bd333d9383a24894a7c54215d7.gif",
+   "price": 33900,
    "sale": null,
    "soldout": false
   },
@@ -102,15 +102,24 @@
   },
   {
    "rank": 12,
-   "no": 2497,
-   "name": "미루 스퀘어넥 레이스 셔링 긴팔 티셔츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261208/dbaac0658b772647f9c7ca7c66a78512.gif",
-   "price": 21900,
+   "no": 2254,
+   "name": "[2color]버튼 모직 카라 퍼 포인트 패딩 숏 자켓",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260923/bb656591e6427d16888435c0e7794498.gif",
+   "price": 59800,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 13,
+   "no": 2436,
+   "name": "리네 그레이 레이스 티어드 캉캉 밴딩 미디 스커트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/7cd640c50ad9ecfdff5bdf7e0891e03d.gif",
+   "price": 36500,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 14,
    "no": 2360,
    "name": "[5color]밤이 니트 군밤 귀달이 모자",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261103/3e8e6577e65c210bb97cdcdf40aba27d.gif",
@@ -119,20 +128,11 @@
    "soldout": false
   },
   {
-   "rank": 14,
-   "no": 2371,
-   "name": "[3color]모모 도트 뽀글이 메리제인 플랫슈즈",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261103/2827d5e01747b536a5db14af9654ba9c.gif",
-   "price": 33600,
-   "sale": null,
-   "soldout": false
-  },
-  {
    "rank": 15,
-   "no": 2311,
-   "name": "[긴팔+블라우스 세트]우드 카라 퍼프 브라운 블라우스 긴팔 투피스 세트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/451e1c883cae2731d8d66f170fc52f23.gif",
-   "price": 35900,
+   "no": 2496,
+   "name": "[2color]에나 배색 보트넥 레이어드 일체형 슬림 긴팔 티셔츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261208/8a432de31d59e4201ff655e0dbe1d5c9.gif",
+   "price": 16800,
    "sale": null,
    "soldout": false
   }
