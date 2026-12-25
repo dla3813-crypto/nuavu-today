@@ -1,21 +1,21 @@
 {
- "updated": "12.25 16:28",
+ "updated": "12.25 18:28",
  "items": [
   {
    "rank": 1,
-   "no": 2557,
-   "name": "[2color]키아 퍼 후드 더블 버튼 벨트 모직 숏 코트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261225/a7662c888674977e0cca222ce679d3d2.gif",
-   "price": 49500,
-   "sale": 47020,
+   "no": 2497,
+   "name": "미루 스퀘어넥 레이스 셔링 긴팔 티셔츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261208/dbaac0658b772647f9c7ca7c66a78512.gif",
+   "price": 21900,
+   "sale": null,
    "soldout": false
   },
   {
    "rank": 2,
-   "no": 2453,
-   "name": "미요 핑크 후드 더블 버튼 모직 하프 코트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/52cd67f6dbde14a3f706aa1313d8ca02.gif",
-   "price": 53800,
+   "no": 2222,
+   "name": "[2color,투피스]어텀 모직 카라 플라워 패턴 긴팔 투피스 자켓 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260917/ced5e7bd333d9383a24894a7c54215d7.gif",
+   "price": 33900,
    "sale": null,
    "soldout": false
   },
@@ -30,51 +30,24 @@
   },
   {
    "rank": 4,
-   "no": 2516,
-   "name": "유라 하트 패턴 반폴라 슬림 긴팔 티셔츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261218/7048e0e08eeb550cacd78aee80338e3f.gif",
-   "price": 15100,
-   "sale": 14340,
-   "soldout": false
-  },
-  {
-   "rank": 5,
-   "no": 2536,
-   "name": "[4color]츠무 체크 셔츠 카라 레이어드 일체형 셔링 버튼 슬림 긴팔 티셔츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261225/0bc79250dfa76e5d0de903e466431e60.gif",
-   "price": 30500,
-   "sale": 28970,
-   "soldout": false
-  },
-  {
-   "rank": 6,
-   "no": 2301,
-   "name": "[투피스 세트]언발 타이 리본  도트 퍼프 투피스 세트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261012/ac13ce16fbb06100f25b170ac4ccfef3.gif",
-   "price": 35900,
+   "no": 2438,
+   "name": "[2color]유자 캉캉 셔링 체크 배색 플레어 도트 미디 스커트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/c2229faec425845c0089b8d21fde0e05.gif",
+   "price": 47700,
    "sale": null,
    "soldout": false
   },
   {
-   "rank": 7,
-   "no": 2510,
-   "name": "[2color]호노 퍼 카라 잔꽃 골덴 방울 스트링 패딩 점퍼",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261218/f499d08481c6e3fba6e339141cfbdff1.gif",
-   "price": 51500,
-   "sale": 48920,
+   "rank": 5,
+   "no": 2269,
+   "name": "[2color]우나 기모 하이넥 버튼 오버핏 후드집업",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261012/a29c114af9e3e8da2ef9b81f640eb3ba.gif",
+   "price": 39800,
+   "sale": null,
    "soldout": false
   },
   {
-   "rank": 8,
-   "no": 2513,
-   "name": "시마 레이스 나비 패치 레이스 밑단 레이어드 니트 플레어 미디 스커트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261218/6bb50943318f40362ffc98b078194ddf.gif",
-   "price": 34500,
-   "sale": 32770,
-   "soldout": false
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "no": 2432,
    "name": "[곰돌이키링세트]미라 퍼 카라 방울 스트링 더블 버튼 케이프 코트",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261117/a378dae94955114ef86d2f4e6e5906fe.gif",
@@ -83,16 +56,25 @@
    "soldout": false
   },
   {
-   "rank": 10,
-   "no": 2222,
-   "name": "[2color,투피스]어텀 모직 카라 플라워 패턴 긴팔 투피스 자켓 세트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260917/ced5e7bd333d9383a24894a7c54215d7.gif",
-   "price": 33900,
+   "rank": 7,
+   "no": 2301,
+   "name": "[투피스 세트]언발 타이 리본  도트 퍼프 투피스 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261012/ac13ce16fbb06100f25b170ac4ccfef3.gif",
+   "price": 35900,
    "sale": null,
    "soldout": false
   },
   {
-   "rank": 11,
+   "rank": 8,
+   "no": 2434,
+   "name": "[3color,투피스세트]히요 리본 프릴 퍼프 니트 탑 레이스 하이넥 긴팔 티셔츠 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/b3ed352bf3bb7bb2e21f2e23dde69d00.gif",
+   "price": 28600,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 9,
    "no": 1621,
    "name": "[5color,3size,기획특가]웰론 후드 경량 패딩",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20251205/a6a3aac5970623e2d9a5017a1dcfb8d9.gif",
@@ -101,20 +83,38 @@
    "soldout": false
   },
   {
-   "rank": 12,
-   "no": 2533,
-   "name": "[2color]오토 스퀘어넥 레이스 셔링 프릴 밑단 긴팔 티셔츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261225/e25ffea3f8e0b52acc9f921693316bad.gif",
-   "price": 25800,
-   "sale": 24510,
-   "soldout": false
-  },
-  {
-   "rank": 13,
+   "rank": 10,
    "no": 1637,
    "name": "[2color,퍼안감]윈터 퍼 부츠",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20251218/00800b605883e3e5a3eb273f294992b8.jpg",
    "price": 35900,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 11,
+   "no": 2212,
+   "name": "[3color]루노 워싱 프릴 미디 스커트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20260916/3ca52a7400aa5622dcde23dc39901570.gif",
+   "price": 31900,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 12,
+   "no": 1641,
+   "name": "싱글 버튼 오버핏 후드 코트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20251218/feed8add7af947eb2507a7733b4fbc97.gif",
+   "price": 52300,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 13,
+   "no": 2486,
+   "name": "[3color]레이 퍼 폴딩 레이스업 플랫폼 스웨이드 부츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/092f6af4ca45a5c6771b4ca3e7782263.gif",
+   "price": 39500,
    "sale": null,
    "soldout": false
   },
@@ -129,10 +129,10 @@
   },
   {
    "rank": 15,
-   "no": 2288,
-   "name": "윈터 스카이블루 퍼 프린트 스트라이프 오버핏 니트 후드 집업",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261012/9bd6c852dca25a378ee63095e945a96f.gif",
-   "price": 31500,
+   "no": 582,
+   "name": "[묶음할인,3color]부유방 커버 나시",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20241202/5cc9e1cdbba3e43f104d45bf9f782895.jpg",
+   "price": 7900,
    "sale": null,
    "soldout": false
   }
