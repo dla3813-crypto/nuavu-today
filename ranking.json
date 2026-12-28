@@ -1,12 +1,12 @@
 {
- "updated": "12.29 02:35",
+ "updated": "12.29 04:35",
  "items": [
   {
    "rank": 1,
-   "no": 2486,
-   "name": "[3color]레이 퍼 폴딩 레이스업 플랫폼 스웨이드 부츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/092f6af4ca45a5c6771b4ca3e7782263.gif",
-   "price": 39500,
+   "no": 2434,
+   "name": "[3color,투피스세트]히요 리본 프릴 퍼프 니트 탑 레이스 하이넥 긴팔 티셔츠 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/b3ed352bf3bb7bb2e21f2e23dde69d00.gif",
+   "price": 28600,
    "sale": null,
    "soldout": false
   },
@@ -21,10 +21,10 @@
   },
   {
    "rank": 3,
-   "no": 2482,
-   "name": "[3color]사유 스타 자수 체크 스트랩 털안감 스노우 부츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/29017799fe060223ef1f186bcb3d16c0.jpg",
-   "price": 29500,
+   "no": 2486,
+   "name": "[3color]레이 퍼 폴딩 레이스업 플랫폼 스웨이드 부츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/092f6af4ca45a5c6771b4ca3e7782263.gif",
+   "price": 39500,
    "sale": null,
    "soldout": false
   },
@@ -39,33 +39,15 @@
   },
   {
    "rank": 5,
-   "no": 2420,
-   "name": "[2color]키에 라운드 카라 싱글 버튼 모직 하프 코트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261117/b92c8925e170ec061df07b70543e353f.gif",
-   "price": 54900,
+   "no": 2483,
+   "name": "[9color]키쿠 도트 투톤 배색 술 니트 머플러",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/d976b24cdfa056052bf7fef271770a48.jpg",
+   "price": 16500,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 6,
-   "no": 2434,
-   "name": "[3color,투피스세트]히요 리본 프릴 퍼프 니트 탑 레이스 하이넥 긴팔 티셔츠 세트",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/b3ed352bf3bb7bb2e21f2e23dde69d00.gif",
-   "price": 28600,
-   "sale": null,
-   "soldout": false
-  },
-  {
-   "rank": 7,
-   "no": 2498,
-   "name": "치사 라운드 카라 리본 스트링 슬림 긴팔 티셔츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261208/ece3b5bf7461e3a8801379743df14d42.gif",
-   "price": 20700,
-   "sale": null,
-   "soldout": false
-  },
-  {
-   "rank": 8,
    "no": 2506,
    "name": "네코 고양이 귀 후드 날개 자수 버튼 스웻 자켓",
    "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261218/66f0f66a9aa698c81abc7ac75fd458b4.gif",
@@ -74,11 +56,29 @@
    "soldout": false
   },
   {
+   "rank": 7,
+   "no": 2482,
+   "name": "[3color]사유 스타 자수 체크 스트랩 털안감 스노우 부츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261203/29017799fe060223ef1f186bcb3d16c0.jpg",
+   "price": 29500,
+   "sale": null,
+   "soldout": false
+  },
+  {
+   "rank": 8,
+   "no": 2322,
+   "name": "로아 베이직 사선 더플 블랙 후드 숏 코트 자켓",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/744fbf6426884510bf1889e32419de3a.gif",
+   "price": 47500,
+   "sale": null,
+   "soldout": false
+  },
+  {
    "rank": 9,
-   "no": 582,
-   "name": "[묶음할인,3color]부유방 커버 나시",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20241202/5cc9e1cdbba3e43f104d45bf9f782895.jpg",
-   "price": 7900,
+   "no": 2329,
+   "name": "[2color]바인 후드 버튼 후리스 후드 집업",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/a3c8aa30c6eaa8b2c917ba260d22f8d1.gif",
+   "price": 38500,
    "sale": null,
    "soldout": false
   },
@@ -102,38 +102,38 @@
   },
   {
    "rank": 12,
-   "no": 2496,
-   "name": "[2color]에나 배색 보트넥 레이어드 일체형 슬림 긴팔 티셔츠",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261208/8a432de31d59e4201ff655e0dbe1d5c9.gif",
-   "price": 16800,
+   "no": 2498,
+   "name": "치사 라운드 카라 리본 스트링 슬림 긴팔 티셔츠",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261208/ece3b5bf7461e3a8801379743df14d42.gif",
+   "price": 20700,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 13,
-   "no": 2347,
-   "name": "[9color]다나 단추 포인트 니트 버킷 비니",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261103/fc32543802ef216a7b0cc347080586b4.gif",
-   "price": 15700,
+   "no": 2311,
+   "name": "[긴팔+블라우스 세트]우드 카라 퍼프 브라운 블라우스 긴팔 투피스 세트",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261028/451e1c883cae2731d8d66f170fc52f23.gif",
+   "price": 35900,
    "sale": null,
    "soldout": false
   },
   {
    "rank": 14,
-   "no": 2529,
-   "name": "요루 퍼 트리밍 후드 버튼 숏 자켓",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261225/0c0410b06ffe3b83508bcb89fe913bcb.gif",
-   "price": 49500,
-   "sale": 47020,
+   "no": 582,
+   "name": "[묶음할인,3color]부유방 커버 나시",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20241202/5cc9e1cdbba3e43f104d45bf9f782895.jpg",
+   "price": 7900,
+   "sale": null,
    "soldout": false
   },
   {
    "rank": 15,
-   "no": 2556,
-   "name": "소요 레이스 트리밍 셔링 비즈 스트링 레이스 밑단 기모 후드 집업",
-   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261225/f408f20dd4e6191d4ccd6a35c21539b5.gif",
-   "price": 35500,
-   "sale": 33720,
+   "no": 2433,
+   "name": "[2color]코나 플라워 배색 골덴 아노락 반집업 오버핏 맨투맨",
+   "img": "https://ecimg.cafe24img.com/pg411b10246464004/nuavu/web/product/medium/20261130/504a180312b2be77b39c89972138730a.gif",
+   "price": 48900,
+   "sale": null,
    "soldout": false
   }
  ]
